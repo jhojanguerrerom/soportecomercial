@@ -663,7 +663,7 @@ class consultas
                 "data" => $resultado
             ]);
 
-            $this->_BD = null;
+            $this->_DB = null;
 
         } catch (PDOException $e) {
             if (ob_get_length()) ob_clean();

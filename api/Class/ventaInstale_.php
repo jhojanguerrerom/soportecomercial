@@ -67,7 +67,7 @@ class ventaInstale
         } catch (PDOException $e) {
             var_dump($e->getMessage());
         }
-        $this->_BD = null;
+        $this->_DB = null;
         echo json_encode($data);
     }
 
@@ -113,7 +113,7 @@ class ventaInstale
         } catch (PDOException $e) {
             var_dump($e);
         }
-        $this->_BD = null;
+        $this->_DB = null;
         echo json_encode($data);
     }
 
@@ -136,7 +136,7 @@ class ventaInstale
         } catch (PDOException $e) {
             var_dump($e->getMessage());
         }
-        $this->_BD = '';
+        $this->_DB = '';
         echo json_encode($data);
     }
 
@@ -154,7 +154,7 @@ class ventaInstale
         } catch (PDOException $th) {
             var_dump($th->getMessage());
         }
-        $this->_BD = '';
+        $this->_DB = '';
         echo json_encode($response);
     }
 }

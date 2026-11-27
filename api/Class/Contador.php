@@ -27,7 +27,7 @@ class Contador
                 $stmt->execute(array(':Fecha' => $fecha, ':Modulo' => $data));
             }
 
-            $this->_BD = null;
+            $this->_DB = null;
 
         } catch (PDOException $e) {
             var_dump($e->getMessage());
